@@ -102,3 +102,11 @@
 - 原稿许可：[arXiv 永久非独占分发许可](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)。文章链接官方原图，配图为根据 §3 与附录 A 自绘的 SVG。
 - [官方实现](https://github.com/YingyingYan1/DGP)核对 `64e82c1960a8afc8ca6b3bd09369d1e415392f84` 的 LLaVA/Vicuna 生成路径，未重跑模型训练或评估。
 - 对应文章：[`docs/papers/computer-vision/2026-11-26-dgp.md`](../docs/papers/computer-vision/2026-11-26-dgp.md)。本地同目录另存提取文本、下载脚本和研读包，不随站点发布。
+
+## HEFedLoRA 来源记录
+
+- 核对日期：2026-12-02。主版本为用户提供的 IEEE Xplore 录用作者版，IEEE Transactions on Dependable and Secure Computing，2026，17 页。PDF 页序与印刷页码一致。
+- 论文入口：[IEEE Xplore](https://ieeexplore.ieee.org/document/11727561/) · [DOI](https://doi.org/10.1109/TDSC.2026.3741858) · [南洋理工大学机构库条目](https://hdl.handle.net/10356/234234)。
+- 原稿位于 `paper-originals/HEFedLoRA_Privacy-Preserving_Heterogeneous_Federated_LoRA_with_Homomorphic_Aggregation.pdf`，6,635,983 字节，SHA-256 为 `691c388bc422b9f967db67a34de3e5a808fb1f157d5f0b396eb99222cc5d4775`。
+- 原稿版权为 IEEE 所有。按 PDF 权利声明，公开札记使用按原图 2 和算法 1 整理的流程图，正文链接指向 IEEE。逐页文本与核对截图放在被 Git 忽略的 `paper-originals/cryptography/2026-hefedlora/`。
+- 对应文章：[`docs/papers/cryptography/2026-12-02-hefedlora.md`](../docs/papers/cryptography/2026-12-02-hefedlora.md)。已核对两轮说明例子的矩阵乘积与定点解码，未重新训练原论文模型。

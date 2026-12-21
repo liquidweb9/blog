@@ -1,0 +1,45 @@
+{
+  "paper": "Differentially Private Federated Low Rank Adaptation Beyond Fixed-Matrix",
+  "authors": ["Ming Wen", "Jiaqi Zhu", "Yuedong Xu", "Yipeng Zhou", "Dingding Han"],
+  "version": "arXiv:2507.09990v1",
+  "pdf": "https://arxiv.org/pdf/2507.09990v1",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "processing": "Rendered at 4 pixels per PDF point with PyMuPDF, clipped to embedded-image bounds, and saved as lossless WebP. Coordinates are measured from the top-left of the PDF page. No labels were added or changed.",
+  "figures": [
+    {
+      "figure": 1,
+      "pdfPage": 2,
+      "boundsPt": [108.0, 72.0, 503.995, 153.512],
+      "dimensionsPx": [1584, 327],
+      "file": "fig-1-motivation.webp"
+    },
+    {
+      "figure": 2,
+      "pdfPage": 4,
+      "boundsPt": [108.0, 71.998, 504.013, 219.143],
+      "dimensionsPx": [1585, 590],
+      "file": "fig-2-pipeline.webp"
+    },
+    {
+      "figure": 3,
+      "pdfPage": 9,
+      "boundsPt": [108.0, 490.221, 504.006, 604.996],
+      "dimensionsPx": [1585, 460],
+      "file": "fig-3-sketch-dimension.webp"
+    },
+    {
+      "figure": 6,
+      "pdfPage": 20,
+      "boundsPt": [108.0, 429.234, 504.004, 561.235],
+      "dimensionsPx": [1585, 529],
+      "file": "fig-6-rank-sweep.webp"
+    },
+    {
+      "figure": 9,
+      "pdfPage": 23,
+      "boundsPt": [108.0, 72.0, 503.995, 214.94],
+      "dimensionsPx": [1584, 572],
+      "file": "fig-9-system-cost.webp"
+    }
+  ]
+}

@@ -11,6 +11,7 @@
 | Rethinking LoRA for Privacy-Preserving Federated Learning in Large Models | [arXiv v1](https://arxiv.org/abs/2602.19926v1) · [v1 PDF](https://arxiv.org/pdf/2602.19926v1) | arXiv v1，2026-02-23；2026-11-02 下载，36 页 | `cryptography/2026-la-lora/paper.pdf` | 未设置 |
 | FedRot-LoRA: Mitigating Rotational Misalignment in Federated LoRA | [arXiv v3](https://arxiv.org/abs/2602.23638v3) · [v3 PDF](https://arxiv.org/pdf/2602.23638v3) | arXiv v3，2026-06-11；2026-11-16 下载，23 页 | `cryptography/2026-fedrot-lora/paper.pdf` | 未设置 |
 | Where to Connect? Boosting MLLMs via Dynamic Gated Pathways across ALL ViT and LLM Layers | [arXiv v1](https://arxiv.org/abs/2611.06844v1) · [v1 PDF](https://arxiv.org/pdf/2611.06844v1) | arXiv v1，2026-11-04；2026-11-26 下载，24 页 | `computer-vision/2026-dgp/paper.pdf` | 未设置 |
+| Differentially Private Federated Low Rank Adaptation Beyond Fixed-Matrix | [arXiv v1](https://arxiv.org/abs/2507.09990v1) · [v1 PDF](https://arxiv.org/pdf/2507.09990v1) | arXiv v1，2025-07-14；2026-12-08 下载，23 页 | `cryptography/2025-fedask/paper.pdf` | 未设置 |
 
 本地原稿位置相对于 `paper-originals/`。新增论文时，补充完整标题、官方 URL、版本或修订日期和实际保存位置；分享链接按需填写。
 
@@ -110,3 +111,13 @@
 - 原稿位于 `paper-originals/HEFedLoRA_Privacy-Preserving_Heterogeneous_Federated_LoRA_with_Homomorphic_Aggregation.pdf`，6,635,983 字节，SHA-256 为 `691c388bc422b9f967db67a34de3e5a808fb1f157d5f0b396eb99222cc5d4775`。
 - 原稿版权为 IEEE 所有。按 PDF 权利声明，公开札记使用按原图 2 和算法 1 整理的流程图，正文链接指向 IEEE。逐页文本与核对截图放在被 Git 忽略的 `paper-originals/cryptography/2026-hefedlora/`。
 - 对应文章：[`docs/papers/cryptography/2026-12-02-hefedlora.md`](../docs/papers/cryptography/2026-12-02-hefedlora.md)。已核对两轮说明例子的矩阵乘积与定点解码，未重新训练原论文模型。
+
+## FedASK 原稿记录
+
+- 下载日期：2026-12-08；主版本 `arXiv:2507.09990v1`，2025-07-14 预印本。23 页，含附录 A–C；PDF 页序与印刷页码一致。
+- 作者：Ming Wen、Jiaqi Zhu、Yuedong Xu、Yipeng Zhou、Dingding Han。
+- 官方全文：[固定版本 PDF](https://arxiv.org/pdf/2507.09990v1) · [同版本 HTML](https://arxiv.org/html/2507.09990v1)。
+- 文件大小：1,876,978 字节；SHA-256：`89c5d06fb8201b7b2a18bad779b2cbae4ae3be79d2e20f0e0056e53d7aba75e8`。
+- 原稿许可：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图 1、2、3、6、9 按 PDF 图像边界裁取并转为无损 WebP，来源见配图目录 `sources.json`。
+- [作者代码](https://github.com/SII-FLEEECERmw/PrivacyFedLLM)核对提交 `56cad74dd81a04f0712f36984c4c9d1e1d273cee` 的双草图、冻结配置与 Opacus 会计入口，未重新训练模型。
+- 对应文章：[`docs/papers/cryptography/2026-12-08-fedask.md`](../docs/papers/cryptography/2026-12-08-fedask.md)。本地原稿目录另存提取文本、研读包、裁图和数值验算脚本，不随站点发布。

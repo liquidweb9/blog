@@ -351,6 +351,7 @@ export default withMermaid(defineConfig({
           text: '密码学与隐私计算研读',
           collapsed: false,
           items: [
+            { text: 'FedASK：差分隐私 LoRA 与双矩阵草图', link: '/papers/cryptography/2026-12-08-fedask' },
             { text: 'HEFedLoRA：异构秩与同态聚合', link: '/papers/cryptography/2026-12-02-hefedlora' },
             { text: 'FedRot-LoRA：低秩坐标对齐与联邦聚合', link: '/papers/cryptography/2026-11-16-fedrot-lora' },
             { text: 'LA-LoRA：本地交替与私有梯度滤波', link: '/papers/cryptography/2026-11-02-la-lora' },

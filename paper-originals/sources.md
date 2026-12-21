@@ -11,6 +11,7 @@
 | Rethinking LoRA for Privacy-Preserving Federated Learning in Large Models | [arXiv v1](https://arxiv.org/abs/2602.19926v1) · [v1 PDF](https://arxiv.org/pdf/2602.19926v1) | arXiv v1，2026-02-23；2026-11-02 下载，36 页 | `cryptography/2026-la-lora/paper.pdf` | 未设置 |
 | FedRot-LoRA: Mitigating Rotational Misalignment in Federated LoRA | [arXiv v3](https://arxiv.org/abs/2602.23638v3) · [v3 PDF](https://arxiv.org/pdf/2602.23638v3) | arXiv v3，2026-06-11；2026-11-16 下载，23 页 | `cryptography/2026-fedrot-lora/paper.pdf` | 未设置 |
 | Where to Connect? Boosting MLLMs via Dynamic Gated Pathways across ALL ViT and LLM Layers | [arXiv v1](https://arxiv.org/abs/2611.06844v1) · [v1 PDF](https://arxiv.org/pdf/2611.06844v1) | arXiv v1，2026-11-04；2026-11-26 下载，24 页 | `computer-vision/2026-dgp/paper.pdf` | 未设置 |
+| Oblivionis: A Lightweight Learning and Unlearning Framework for Federated Large Language Models | [AAAI 2026 paper 40045](https://ojs.aaai.org/index.php/AAAI/article/view/40045) · [arXiv v2](https://arxiv.org/abs/2508.08875v2) · [v2 PDF](https://arxiv.org/pdf/2508.08875v2) | arXiv v2，2025-11-08 修订；2026-12-21 获取，25 页 | `cryptography/2026-oblivionis/paper-v2.pdf` | 未设置 |
 | Differentially Private Federated Low Rank Adaptation Beyond Fixed-Matrix | [arXiv v1](https://arxiv.org/abs/2507.09990v1) · [v1 PDF](https://arxiv.org/pdf/2507.09990v1) | arXiv v1，2025-07-14；2026-12-08 下载，23 页 | `cryptography/2025-fedask/paper.pdf` | 未设置 |
 
 本地原稿位置相对于 `paper-originals/`。新增论文时，补充完整标题、官方 URL、版本或修订日期和实际保存位置；分享链接按需填写。
@@ -121,3 +122,14 @@
 - 原稿许可：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原图 1、2、3、6、9 按 PDF 图像边界裁取并转为无损 WebP，来源见配图目录 `sources.json`。
 - [作者代码](https://github.com/SII-FLEEECERmw/PrivacyFedLLM)核对提交 `56cad74dd81a04f0712f36984c4c9d1e1d273cee` 的双草图、冻结配置与 Opacus 会计入口，未重新训练模型。
 - 对应文章：[`docs/papers/cryptography/2026-12-08-fedask.md`](../docs/papers/cryptography/2026-12-08-fedask.md)。本地原稿目录另存提取文本、研读包、裁图和数值验算脚本，不随站点发布。
+
+
+
+## Oblivionis 来源记录
+
+- 主版本为 AAAI 2026 正式论文，*Proceedings of the AAAI Conference on Artificial Intelligence* 40(33)，28185–28193，DOI 10.1609/aaai.v40i33.40045。正式版正文明确链接作者的扩展版。
+- 作者扩展版为 arXiv:2508.08875v2，2025-11-08 修订，25 页。正文中的具体遗忘损失、附录指标定义和补充实验以此版本核对。
+- 官方来源：[AAAI 正式论文 PDF](https://ojs.aaai.org/index.php/AAAI/article/download/40045/44006) · [AAAI 论文页](https://ojs.aaai.org/index.php/AAAI/article/view/40045) · [扩展版 PDF](https://arxiv.org/pdf/2508.08875v2)。下载到本地的扩展版保存在 `paper-originals/cryptography/2026-oblivionis/paper-v2.pdf`，SHA-256 为 `12973ee251611c0d01c40bdff0761f59682134c646d28c18943a297fdc1fcffb`。
+- 正式版表 1 与扩展版表 2 的 TOFU 逐组合数字一致。正式版叙述将 3B FedAdagrad FTR概括为 0.66，而表 1 中 GradAscent/NPO/SimNPO 为 0.73、GradDiff 为 0.71、Retrain 为 0.66。正文逐项说明此口径冲突并以表格组合为准。
+- 按提交 `375e01b2bafbb3f217a49f6bd4c2cd11ffdbad6f` 核对[作者实现](https://github.com/fyzhang1/Oblivionis)，未重跑训练。方法演算为构造例子。正文流程图为自行重绘，未复用论文原图。
+- 对应文章：[`docs/papers/cryptography/2026-12-21-oblivionis.md`](../docs/papers/cryptography/2026-12-21-oblivionis.md)。

@@ -1,0 +1,32 @@
+{
+  "paper": "Oblivionis: A Lightweight Learning and Unlearning Framework for Federated Large Language Models",
+  "authors": [
+    "Fuyao Zhang",
+    "Xinyu Yan",
+    "Tiantong Wu",
+    "Wenjie Li",
+    "Tianxiang Chen",
+    "Yang Cao",
+    "Ran Yan",
+    "Longtao Huang",
+    "Wei Yang Bryan Lim",
+    "Qiang Yang"
+  ],
+  "version": "arXiv:2508.08875v2",
+  "pdf": "https://arxiv.org/pdf/2508.08875v2",
+  "figure": "Figure 2",
+  "pdfPage": 3,
+  "boundsPt": [
+    53,
+    52,
+    560,
+    260
+  ],
+  "dimensionsPx": [
+    1521,
+    624
+  ],
+  "file": "fig-2-framework.webp",
+  "processing": "Rendered from the vector PDF at 3 pixels per PDF point, cropped to the figure area, converted from PNG to lossless WebP. No labels were added or changed.",
+  "license": "arXiv non-exclusive distribution license. Copyright remains with the authors."
+}
